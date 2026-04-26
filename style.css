@@ -90,3 +90,12 @@ nav{
 .about-container p{
     max-width: 500px;
 }
+h1{
+    font-size: 32px;
+}
+a{
+    color: #007bff;
+}
+a:hover{
+    text-decoration: underline;
+}
