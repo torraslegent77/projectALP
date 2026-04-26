@@ -5,16 +5,28 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <nav>
+            <h2>ProjectAlpha</h2>
+            <div>
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+            </div>
+        </nav>
         <div class="container">
         <h1>Welcome to my ProjectAlpha</h1>
         <p>This is my first project using  VS Code and GitHub</p>
         <button onclick="showMessage()">Click me</button>
         <hr>
-        <div class="card">
+        <div class="card" id="about">
             <h2>About Me</h2>
-            <p>I am learning web development and building my skills step by step.</p>
+            <div class="about-container">
+                <img src="profile.png.png" alt="Profile Image">
+                <p>I am learning web development and building my skills step by step.</p>
+            </div>
         </div>
-        <div class="card">
+        <div class="card" id="skills">
             <h2>My Skills</h2>
             <ul>
                 <li>HTML</li>
@@ -22,7 +34,7 @@
                 <li>JavaScript</li>
         </ul>
         </div>
-        <div class="card">
+        <div class="card" id="projects">
             <h2>My Projects</h2>
             <p>ProjectAlpha- My first website.</p>
         </div>
